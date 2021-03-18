@@ -58,3 +58,7 @@ adduser XX
 # 删除用户 
 userdel 删除用户，
 userdel只能删除用户，并不会删除相关的目录文件。userdel -r 可以删除用户及相关目录。 
+
+# Linux给普通用户赋读写权限(root用户下操作)
+chown -R name:group 文件或者目录
+
