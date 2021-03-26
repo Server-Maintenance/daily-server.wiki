@@ -64,3 +64,5 @@ chown -R name:group 文件或者目录
 
 # 搜索文件
 find 目录 -name 文件关键字
+# 在文件中搜索关键字,显示所在行数
+grep -n 'yx' 文件路径+文件名
