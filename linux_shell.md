@@ -62,3 +62,5 @@ userdel只能删除用户，并不会删除相关的目录文件。userdel -r �
 # Linux给普通用户赋读写权限(root用户下操作)
 chown -R name:group 文件或者目录
 
+# 搜索文件
+find 目录 -name 文件关键字
