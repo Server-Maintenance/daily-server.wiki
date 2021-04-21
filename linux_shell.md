@@ -53,7 +53,7 @@ lsof -i:8899
 kill -9 PID
 
 # 新建用户 
-adduser XX
+useradd XX
 
 # 删除用户 
 userdel 删除用户，
