@@ -66,3 +66,6 @@ chown -R name:group 文件或者目录
 find 目录 -name 文件关键字
 # 在文件中搜索关键字,显示所在行数
 grep -n 'yx' 文件路径+文件名
+
+#查看目录大小
+du -h -x --max-depth=1  路径
